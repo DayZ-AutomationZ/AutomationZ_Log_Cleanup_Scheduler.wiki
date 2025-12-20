@@ -48,9 +48,6 @@ AutomationZ_Log_Cleanup_Scheduler/
 ├─ config/
 │ └─ log_cleanup_config.json
 ├─ logs/
-├─ logs_cache/
-├─ reports/
-├─ state/
 ├─ run_windows.bat
 ├─ run_linux_mac.sh
 └─ README.md
@@ -78,12 +75,6 @@ chmod +x run_linux_mac.sh
 | Help        | Quick usage instructions       |
 
 Each tab is explained in detail below.
-
----
-
-# 🖼️ IMAGE-SPECIFIC README SECTIONS  
-*(Use these directly **below each screenshot** on GitHub or Wiki)*
-
 ---
 ## 🖼️ **Dashboard**  
 [![Log_Cleanup_Dashboard.png](https://i.postimg.cc/C1ZNQDHH/Log_Cleanup_Dashboard.png)](https://postimg.cc/HcgXJrNV)
@@ -237,6 +228,7 @@ Maximum wait time for FTP operations.
 
 ### Save Settings
 All changes are written to the configuration file immediately.
+---
 🧩 Part of AutomationZ Control Center
 This tool is part of the AutomationZ Admin Toolkit:
 
